@@ -896,3 +896,4 @@ Alan Furst | Night Soldiers | r | 09/2026 | N
 Arthur C. Clarke | Rendez-vous with Rama | r | 09/2026 | N
 Becky Chambers | A Psalm for the Wild-Built | r | 09/2026 | N
 China Mieville | Iron Council | r | 10/2026 | N
+Larry Niven | Ringworld | r | 10/2026 | N

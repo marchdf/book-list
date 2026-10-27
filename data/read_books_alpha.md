@@ -622,6 +622,7 @@ Kurt Nassau | The Physics and Chemistry of Color | r | 02/2019 | Y
 Jo Nesbo | Knife | r | 08/2020 | Y
 Viet Thanh Nguyen | The Sympathizer | r | 07/2021 | N
 Stan Nichols | Orcs | r | | Y
+Larry Niven | Ringworld | r | 10/2026 | N
 Garth Nix | Abhorsen | r | | Y
 Garth Nix | Lirael | r | | Y
 Garth Nix | Sabriel | r | | N
