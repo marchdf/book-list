@@ -60,6 +60,7 @@ Robert Jackson Bennett | The Tainted Cup | r | 06/2025 | N
 John Berger | Ways of Seeing | r | | Y
 William Bernstein | The Four Pillars of Investing | r | 10/2013 | Y
 Isabella Bird | A Lady's Life in the Rocky Mountains | r | 11/2019 | N
+Olivie Blake | The Atlas Six | r | 11/2026 | N
 Pierre Bottero | D'un monde à l'autre | r | 01/2018 | N
 Pierre Bottero | Ellana | r | 08/2017 | N
 T. C. Boyle | East is East | r | 12/2021 | N
