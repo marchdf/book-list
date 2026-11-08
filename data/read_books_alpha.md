@@ -877,6 +877,7 @@ Oscar Wilde | The Portrait of Dorian Grey | r | | Y
 Isabel Wilkerson | The Warmth of Other Suns | r | 08/2015 | Y
 John Williams | Augustus | r | 06/2022 | Y
 John Williams | Stoner | r | 04/2017 | Y
+Connie Willis | Doomsday Book | r | 11/2026 | N
 Robert Shea and R.A. Wilson | The Illuminatus! Trilogy | r | | Y
 Robert Shea and R.A. Wilson | The Illuminatus! Trilogy | rr | 04/2011 | Y
 Robert Shea and R.A. Wilson | The Illuminatus! Trilogy Part 3 | rr | 02/2015 | Y

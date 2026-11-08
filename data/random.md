@@ -36,6 +36,7 @@ G.R.R. Martin | A Song of Ice and Fire |
 Arkady Martine | Teixcalaan series |
 Kim Stanley Robinson | Mars trilogy | Green Mars
 Brian Sanderson | Mistborn | The Alloy of Law
+Connie Willis | Oxford Time Travel | To Say Nothing of the Dog
 
 ## Other
 Author | Title
