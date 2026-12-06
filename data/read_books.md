@@ -899,3 +899,4 @@ China Mieville | Iron Council | r | 10/2026 | N
 Larry Niven | Ringworld | r | 10/2026 | N
 Olivie Blake | The Atlas Six | r | 11/2026 | N
 Connie Willis | Doomsday Book | r | 11/2026 | N
+Robert Jordan | Knife of Dreams | rr | 12/2026 | Y

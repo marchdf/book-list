@@ -436,6 +436,7 @@ J.V. Jones | A Fortress of Grey Ice | r | | Y
 Tayari Jones | An American Marriage | r | 04/2023 | Y
 Robert Jordan | A Crown of Swords | rr | 12/2011 | Y
 Robert Jordan | Crossroads of Twilight | r | 01/2015 | Y
+Robert Jordan | Knife of Dreams | rr | 12/2026 | Y
 Robert Jordan | Lord of Chaos | rr | 05/2011 | Y
 Robert Jordan | New Spring | r | | Y
 Robert Jordan | The Dragon Reborn | rr | 06/2010 | Y
