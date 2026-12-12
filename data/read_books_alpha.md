@@ -583,6 +583,7 @@ China Mieville | Perdido Street Station | r | 11/2013 | Y
 China Mieville | The City and the City | r | 07/2019 | Y
 China Mieville | The Scar | r | 06/2026 | N
 Mike Mignola | Hellboy in Hell | r | 03/2020 | N
+Tiya Miles | Wild Girls | r | 12/2026 | N
 Candice Millard | Hero of the Empire | r | 04/2017 | Y
 Frank Miller | A Dame to Kill For | r | | Y
 Frank Miller | The Hard Goodbye | r | | Y
