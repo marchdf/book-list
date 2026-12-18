@@ -802,6 +802,7 @@ Robert Louis Stevenson | Around the World in 80 Days | r | | Y
 Robert Louis Stevenson | Kidnapped | r | | Y
 Robert Louis Stevenson | The Black Arrow | r | 04/2014 | N
 Robert Louis Stevenson | Treasure Island | r | | Y
+George R. Stewart | Earth Abides | r | 12/2026 | N
 Bram Stoker | Dracula | r | | Y
 Elizabeth Strout | The Burgess Boys | r | 12/2017 | Y
 Robert Sutton | The No Asshole Rule | r | 07/2020 | N

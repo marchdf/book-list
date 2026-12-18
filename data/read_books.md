@@ -901,4 +901,5 @@ Olivie Blake | The Atlas Six | r | 11/2026 | N
 Connie Willis | Doomsday Book | r | 11/2026 | N
 Robert Jordan | Knife of Dreams | rr | 12/2026 | Y
 Tiya Miles | Wild Girls | r | 12/2026 | N
+George R. Stewart | Earth Abides | r | 12/2026 | N
 Emil Wilson | The Nightingales | r | 12/2026 | N
