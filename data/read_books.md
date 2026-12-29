@@ -873,7 +873,7 @@ James S. A. Corey | The Mercy of Gods | r | 03/2026 | N
 Lev Grossman | The Magicians | r | 03/2026 | N
 Vincent Delecroix | Naufrage | r | 03/2026 | N
 Steven Erikson | The Bonehunters | r | 04/2026 | N
-Matt Dinniman | Dungeon Crawler Carl | 04/2026 | N
+Matt Dinniman | Dungeon Crawler Carl | r | 04/2026 | N
 Maggie O'Farrell | Hamnet | r | 04/2026 | N
 Antoine Laurain | Millésime 54 | r | 04/2026 | Y
 Orson Scott Card | Speaker for the Dead | r | 05/2026 | N
@@ -901,3 +901,4 @@ Olivie Blake | The Atlas Six | r | 11/2026 | N
 Connie Willis | Doomsday Book | r | 11/2026 | N
 Robert Jordan | Knife of Dreams | rr | 12/2026 | Y
 Tiya Miles | Wild Girls | r | 12/2026 | N
+Emil Wilson | The Nightingales | r | 12/2026 | N
