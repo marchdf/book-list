@@ -206,7 +206,7 @@ Charles Dickens | The Tale of Two Cities | r | | Y
 Seth Dickinson | The Monster Baru Cormorant | r | 03/2022 | N
 Seth Dickinson | The Traitor Baru Cormorant | r | 01/2022 | N
 Seth Dickinson | The Tyrant Baru Cormorant | r | 05/2022 | N
-Matt Dinniman | Dungeon Crawler Carl | 04/2026 | N|
+Matt Dinniman | Dungeon Crawler Carl | r | 04/2026 | N
 E. L. Doctorow | The March | r | 02/2017 | Y
 Anthony Doerr | All The Light We Cannot See | r | 03/2021 | Y
 Anthony Doerr | Cloud Cuckoo Land | r | 06/2023 | Y
@@ -672,6 +672,7 @@ George Orwell | Down and Out in Paris and London | r | 09/2013 | Y
 Richard Osman | The Thursday Murder Club | r | 11/2025 | N
 Emily Oster | Cribsheet | r | 10/2019 | Y
 Delia Owens | Where the Crawdads Sing | r | 05/2019 | Y
+Marcel Pagnol | La Gloire de mon pere | rr | 01/2027 | Y
 Chuck Palahniuk | Lullaby | r | 10/2010 | Y
 Orhan Pamuk | The Black Book | r | 01/2018 | Y
 Pamela Paul | My Life with Bob | r | 10/2017 | Y
@@ -881,6 +882,7 @@ Isabel Wilkerson | The Warmth of Other Suns | r | 08/2015 | Y
 John Williams | Augustus | r | 06/2022 | Y
 John Williams | Stoner | r | 04/2017 | Y
 Connie Willis | Doomsday Book | r | 11/2026 | N
+Emil Wilson | The Nightingales | r | 12/2026 | N
 Robert Shea and R.A. Wilson | The Illuminatus! Trilogy | r | | Y
 Robert Shea and R.A. Wilson | The Illuminatus! Trilogy | rr | 04/2011 | Y
 Robert Shea and R.A. Wilson | The Illuminatus! Trilogy Part 3 | rr | 02/2015 | Y

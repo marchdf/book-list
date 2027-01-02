@@ -903,3 +903,4 @@ Robert Jordan | Knife of Dreams | rr | 12/2026 | Y
 Tiya Miles | Wild Girls | r | 12/2026 | N
 George R. Stewart | Earth Abides | r | 12/2026 | N
 Emil Wilson | The Nightingales | r | 12/2026 | N
+Marcel Pagnol | La Gloire de mon pere | rr | 01/2027 | Y
